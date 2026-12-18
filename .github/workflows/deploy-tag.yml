@@ -79,9 +79,9 @@ jobs:
           # body_path: ${{ github.workspace }}/CHANGELOG.md
           ## set release binaries, empty means do not upload files for release
           # https://github.com/isaacs/node-glob
-          files: |
-            **/*metadata.json
-            **/*checksums.txt
-            **/*.zip
-            **/*.tar.gz
-            **/*.sha256
+#          files: |
+#            **/*metadata.json
+#            **/*checksums.txt
+#            **/*.zip
+#            **/*.tar.gz
+#            **/*.sha256
