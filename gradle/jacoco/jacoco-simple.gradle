@@ -27,7 +27,7 @@ def excludes = [
         '**/*_Factory*.*',
 ]
 
-def jacoco_version = "0.8.8"
+def jacoco_version = "0.8.16"
 
 jacoco {
     toolVersion = jacoco_version
@@ -48,7 +48,7 @@ jacocoTestReport {
         csv.required.set(true)
         xml.required.set(true)
         html.required.set(true)
-        html.outputLocation.file("$buildDir/reports/jacocoHtml")
+        html.outputLocation.set(layout.buildDirectory.dir("reports/jacocoHtml"))
     }
 }
 

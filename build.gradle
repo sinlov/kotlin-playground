@@ -13,13 +13,13 @@ buildscript {
     repositories {
 //        maven { url 'https://maven.aliyun.com/nexus/content/groups/public/' }
         mavenCentral()
-//        maven { url "https://plugins.gradle.org/m2/" }
+        maven { url "https://plugins.gradle.org/m2/" }
     }
 
     dependencies {
-        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:1.6.21"
-        classpath 'info.solidsoft.gradle.pitest:gradle-pitest-plugin:1.5.1'
-        classpath "io.gitlab.arturbosch.detekt:detekt-gradle-plugin:1.15.0"
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0"
+        classpath 'info.solidsoft.gradle.pitest:gradle-pitest-plugin:1.19.0'
+        classpath "io.gitlab.arturbosch.detekt:detekt-gradle-plugin:1.23.8"
     }
 }
 
@@ -39,28 +39,16 @@ allprojects {
     }
 
     apply plugin: "kotlin"
-    compileKotlin {
-        kotlinOptions {
-            jvmTarget = JavaVersion.VERSION_11
-//            freeCompilerArgs = ['-Xjsr305=strict']
-//            javaParameters = true
-        }
-    }
-    compileTestKotlin {
-        kotlinOptions {
-            jvmTarget = JavaVersion.VERSION_11
-//            freeCompilerArgs = ['-Xjsr305=strict']
-//            javaParameters = true
-        }
-    }
     kotlin {
-        experimental {
-            coroutines "enable"
+        compilerOptions {
+            jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_11)
+//            freeCompilerArgs.addAll(['-Xjsr305=strict'])
+//            javaParameters = true
         }
     }
 }
 
 // above gradle 3.+
 clean {
-    delete rootProject.buildDir
+    delete rootProject.layout.buildDirectory
 }

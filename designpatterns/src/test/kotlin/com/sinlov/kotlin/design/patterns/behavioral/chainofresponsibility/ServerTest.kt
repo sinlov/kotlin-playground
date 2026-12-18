@@ -4,8 +4,8 @@ import io.kotest.assertions.timing.continually
 import io.kotest.assertions.until.fixed
 import io.kotest.core.spec.style.ShouldSpec
 import io.kotest.matchers.shouldBe
+import kotlin.time.Duration.Companion.seconds
 import kotlin.time.ExperimentalTime
-import kotlin.time.seconds
 
 @ExperimentalTime
 class ServerTest : ShouldSpec({

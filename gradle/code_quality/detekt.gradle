@@ -1,7 +1,7 @@
 // https://detekt.github.io/detekt/
 apply plugin: 'io.gitlab.arturbosch.detekt'
 detekt {
-    toolVersion = "1.15.0"
+    toolVersion = "1.23.8"
     parallel = false
     buildUponDefaultConfig = true
     config = files "$rootDir/gradle/code_quality/${projectDir.name}/detekt.yml"

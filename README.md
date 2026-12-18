@@ -15,11 +15,11 @@
 
 | item                 | version | can use version |
 |:---------------------|:--------|:------------------------|
-| java                 | 1.17+    | ![](https://img.shields.io/badge/-Java-007396?logo=Java&logoColor=white&style=) |
-| gradle               | 7.3.+   | [![](https://img.shields.io/badge/-Gradle-02303A?logo=Gradle&logoColor=white&style=)](https://gradle.org/install/) |
-| kotlin-gradle-plugin | 1.6.21  | [![](https://img.shields.io/maven-central/v/org.jetbrains.kotlin/kotlin-gradle-plugin.svg?label=latest%20release)](https://search.maven.org/search?q=g:org.jetbrains.kotlin%20AND%20a:kotlin-gradle-plugin) |
+| java                 | 17+     | ![](https://img.shields.io/badge/-Java-007396?logo=Java&logoColor=white&style=) |
+| gradle               | 9.9.4   | [![](https://img.shields.io/badge/-Gradle-02303A?logo=Gradle&logoColor=white&style=)](https://gradle.org/install/) |
+| kotlin-gradle-plugin | 2.5.0   | [![](https://img.shields.io/maven-central/v/org.jetbrains.kotlin/kotlin-gradle-plugin.svg?label=latest%20release)](https://search.maven.org/search?q=g:org.jetbrains.kotlin%20AND%20a:kotlin-gradle-plugin) |
 | junit                | 4.13.2  | [![](https://img.shields.io/maven-central/v/junit/junit.svg?label=latest%20release)](https://search.maven.org/search?q=g:junit%20AND%20a:junit) |
-| kotest               | 5.5.5   | [![](https://img.shields.io/maven-central/v/io.kotest/kotest-framework-api-jvm.svg?label=latest%20release)](https://search.maven.org/search?q=kotest) |
+| kotest               | 5.9.1   | [![](https://img.shields.io/maven-central/v/io.kotest/kotest-framework-api-jvm.svg?label=latest%20release)](https://search.maven.org/search?q=kotest) |
 
 more package version see [config.gradle](config.gradle)
 

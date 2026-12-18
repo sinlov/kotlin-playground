@@ -7,7 +7,6 @@ class ShapeTest : FunSpec({
 
     lateinit var blue: Blue
     lateinit var red: Red
-    lateinit var picture: Shape
     beforeTest {
         blue = Blue()
         red = Red()
@@ -20,7 +19,7 @@ class ShapeTest : FunSpec({
         circle.color.colorName() shouldBe "red"
     }
     test("graphic") {
-        picture = Circle(blue)
+        var picture: Shape = Circle(blue)
         picture.graphic() shouldBe "Circle as color: blue"
         picture = Square(red)
         picture.graphic() shouldBe "Square as color: red"
